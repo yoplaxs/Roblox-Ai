@@ -1,0 +1,18 @@
+{
+  "name": "entity003-ai-server",
+  "version": "2.0.0",
+  "description": "Render server for Roblox Entity003 AI responses",
+  "main": "entity003-render-server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node entity003-render-server.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "express": "latest",
+    "openai": "latest"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
